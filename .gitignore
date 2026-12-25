@@ -1,0 +1,22 @@
+# data and models
+storage/
+artifacts/
+images/
+labels/
+targets/
+*.tar
+*.tgz
+*.h5
+*.keras
+*.png
+*.tif
+!docs/**/*.png
+# python
+__pycache__/
+.venv/
+*.pyc
+# node
+node_modules/
+dist/
+# secrets
+.env
